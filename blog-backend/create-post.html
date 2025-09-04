@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Post</title>
+</head>
+<body>
+  <h2>Create New Blog Post</h2>
+  <form id="postForm">
+    <label>Title:</label><br>
+    <input type="text" name="title" required><br><br>
+
+    <label>Content:</label><br>
+    <textarea name="content" required></textarea><br><br>
+
+    <label>Author:</label><br>
+    <input type="text" name="author"><br><br>
+
+    <button type="submit">Create Post</button>
+  </form>
+
+  <p id="response"></p>
+
+  <script>
+    document.getElementById("postForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(e.target);
+      const data = Object.fromEntries(formData);
+
+      const res = await fetch("http://localhost:5000/posts", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      });
+
+      const result = await res.json();
+      document.getElementById("response").textContent = result.message || "Error occurred!";
+    });
+  </script>
+</body>
+</html>

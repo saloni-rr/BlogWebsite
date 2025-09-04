@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Posts</title>
+</head>
+<body>
+  <h2>All Blog Posts</h2>
+  <button id="loadPosts">Load Posts</button>
+  <ul id="postsList"></ul>
+
+<script>
+document.getElementById("loadPosts").addEventListener("click", async () => {
+  const res = await fetch("http://localhost:5000/posts");
+  const posts = await res.json();
+  
+  const ul = document.getElementById("postsList");
+  ul.innerHTML = "";
+  
+  posts.forEach(post => {
+    const li = document.createElement("li");
+    li.innerHTML = `<strong>${post.title}</strong> by ${post.author} <br> ${post.content}`;
+    ul.appendChild(li);
+  });
+});
+</script>
+
+  </script>
+</body>
+</html>

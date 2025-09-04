@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Exploring JavaScript",
+    "content": "JavaScript is a versatile language used for both frontend and backend development.",
+    "author": "Alice Johnson"
+  },
+  {
+    "title": "Learning Node.js",
+    "content": "Node.js allows you to run JavaScript on the server side, making full-stack development possible.",
+    "author": "Bob Smith"
+  },
+  {
+    "title": "Understanding Express",
+    "content": "Express.js is a fast, unopinionated, minimalist web framework for Node.js.",
+    "author": "Charlie Brown"
+  },
+  {
+    "title": "My First Blog Post",
+    "content": "Writing your first blog post can be exciting and fun. Start with something simple.",
+    "author": "Diana Prince"
+  },
+  {
+    "title": "Tips for HTML & CSS",
+    "content": "HTML and CSS are the building blocks of web design. Practice and experiment regularly.",
+    "author": "Ethan Hunt"
+  },
+  {
+    "title": "Understanding Databases",
+    "content": "Databases store information for your applications. MySQL and MongoDB are popular choices.",
+    "author": "Fiona Gallagher"
+  },
+  {
+    "title": "Backend vs Frontend",
+    "content": "Frontend is what users see, backend is what happens behind the scenes. Both are important.",
+    "author": "George Martin"
+  },
+  {
+    "title": "Learning React",
+    "content": "React is a popular JavaScript library for building interactive user interfaces.",
+    "author": "Hannah Williams"
+  },
+  {
+    "title": "Debugging Tips",
+    "content": "Debugging can be frustrating. Use console logs, breakpoints, and read errors carefully.",
+    "author": "Ian Fleming"
+  },
+  {
+    "title": "Deploying Your App",
+    "content": "Once your app is ready, deployment makes it live on the internet. Platforms like Heroku help.",
+    "author": "Jane Doe"
+  }
+]
